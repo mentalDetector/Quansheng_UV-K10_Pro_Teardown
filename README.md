@@ -4,6 +4,8 @@
 
 This project contains high resolution images of the Quansheng UV-K10 Pro (Full Version) radio.
 
+<img src="https://github.com/mentalDetector/Quansheng_UV-K10_Pro_Teardown/blob/main/images/Quansheng_UV-K10_Pro_Teardown_10.jpg?raw=true" width="1024"/>
+
 ## License
 
 All accompanying text, manuals, images, and other documentation are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.  
